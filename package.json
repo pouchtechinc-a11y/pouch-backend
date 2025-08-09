@@ -2,17 +2,17 @@
   "name": "pouch-backend",
   "version": "1.0.0",
   "description": "",
-  "main": "server.js",
+  "private": true,
+  "engines": { "node": "18.x" },
+  "type": "commonjs",
   "scripts": {
-    "start": "node server.js"
+    "dev": "vercel dev"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
-    "cors": "^2.8.5",
-    "express": "^5.1.0",
-    "plaid": "^37.0.0"
+    "firebase-admin": "^12.6.0",
+    "plaid": "^25.0.0"
   }
 }
