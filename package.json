@@ -3,15 +3,20 @@
   "version": "1.0.0",
   "description": "",
   "private": true,
-  "engines": { "node": "18.x" },
+  "engines": {
+    "node": "22.x"
+  },
   "type": "commonjs",
   "scripts": {
-    "dev": "vercel dev"
+    "dev": "vercel dev",
+    "dev:express": "node server.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
     "firebase-admin": "^12.6.0",
     "plaid": "^25.0.0"
   }

@@ -1,5 +1,7 @@
+// api/_lib/plaid.js
 const { Configuration, PlaidApi, PlaidEnvironments } = require("plaid");
 
+// Use env, default to sandbox for safety
 const env = (process.env.PLAID_ENV || "sandbox").toLowerCase();
 
 const config = new Configuration({
@@ -17,5 +19,4 @@ const config = new Configuration({
 });
 
 const plaid = new PlaidApi(config);
-
 module.exports = { plaid };
